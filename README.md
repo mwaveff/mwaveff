@@ -2,11 +2,12 @@
 
 ### Passionate programmer
 
+- 🚀 Founder and developer at **[Native Solutions](https://nativesolutions.dev/en/)**: websites, Telegram bots, AI agents and automation for small businesses
 - 👨‍💻 My CV website - **[CV](https://mwaveff.github.io/CV/)**
 
 <h3 align="left">Connect with me:</h3>
 <a href="https://github.com/mwaveff" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="mwaveff" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/mwaveff" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mwaveff" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/nazar-vavryk777/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mwaveff" height="30" width="40" /></a>
 <a href="https://kaggle.com/mwaveff" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="mwaveff" height="30" width="40" /></a>
 <a href="https://instagram.com/nevermint0" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="nevermint0" height="30" width="40" /></a>
 <a href="https://leetcode.com/mwaveff" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="mwaveff" height="30" width="40" /></a>
